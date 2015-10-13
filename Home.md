@@ -1,3 +1,5 @@
+[Click here](http://randoop.github.io/randoop/) to get to the Randoop project page.
+
 ## What is Randoop? ##
 
 Randoop is an automatic unit test generator for Java. It automatically creates unit tests for your classes, in JUnit format.
@@ -7,7 +9,7 @@ Randoop is an automatic unit test generator for Java. It automatically creates u
 
 ### Randoop plugin for Eclipse ###
 
-Check out the [Randoop plugin for Eclipse](http://randoop.googlecode.com/hg/plugin/doc/index.html), which lets you automatically generate JUnit tests for your project.
+Check out the [Randoop plugin for Eclipse](https://rawgit.com/randoop/randoop/master/plugin/doc/index.html), which lets you automatically generate JUnit tests for your project.
 
 
 ---
@@ -15,9 +17,9 @@ Check out the [Randoop plugin for Eclipse](http://randoop.googlecode.com/hg/plug
 
 ## Documentation ##
 
-[Randoop user manual](http://randoop.googlecode.com/hg/doc/index.html)
+[Randoop user manual](https://rawgit.com/randoop/randoop/master/doc/index.html)
 
-[Randoop developer manual](http://randoop.googlecode.com/hg/doc/dev.html)
+[Randoop developer manual](https://rawgit.com/randoop/randoop/master/doc/dev.html)
 
 ### Presentation slides (in chronological order) ###
 
@@ -32,7 +34,7 @@ Check out the [Randoop plugin for Eclipse](http://randoop.googlecode.com/hg/plug
 
 ### Project Ideas (for contributors/researchers) ###
 
-[Project ideas page](http://code.google.com/p/randoop/wiki/ProjectIdeas)
+[Project ideas page](https://github.com/randoop/randoop/wiki/ProjectIdeas)
 
 
 ---
